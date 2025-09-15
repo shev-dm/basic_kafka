@@ -1,0 +1,5 @@
+# Создание топика
+docker exec -it kafka1 kafka-topics --create --topic my-topic --partitions 3 --replication-factor 2 --if-not-exists --zookeeper zookeeper:2181
+
+# Подробная информация
+docker exec -it kafka1 kafka-topics --describe --topic my-topic --bootstrap-server kafka1:9092
